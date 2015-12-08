@@ -1,4 +1,3 @@
-#RampSlider
 Directive, die eine Art Slider mit einem Farbverlauf erstellt.
 
 ###Verwendung
