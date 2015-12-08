@@ -1,7 +1,6 @@
-#Resizer
 Die Resizer-Directive erlaubt es, die Größe zweier Div-Container mittels eines Balkens zu verschieben.
 
-###Aufbau
+###Verwendung
 ```html
 <div class="parent">
     <div class="container1"></div>
