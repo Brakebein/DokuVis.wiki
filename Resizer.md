@@ -16,7 +16,7 @@ Die Resizer-Directive erlaubt es, die Größe zweier Div-Container mittels eines
     </div>
 </div>
 ```
-
+-
 ###Attribute
 * **resizer** Art des Resizers (`vertical` oder `horizontal`)
 * **resizer-anim** Position, zu der Resizer animiert hinfahren soll. Durch Ändern des Wertes wird die Animation ausgelöst. D.h. am besten wird eine $scope-Variable im Controller angelegt und hier übergeben. (optional)
@@ -33,6 +33,7 @@ Die Resizer-Directive erlaubt es, die Größe zweier Div-Container mittels eines
 * **resizer-bottom** CSS-Selektor des oberen Containers
 * **resizer-bottom-min** Mindesthöhe des unteren Containers, die nicht unterschritten werden darf (optional)
 
+-
 ###Style
 CSS bereits in `project.css` definiert.
 ```css
