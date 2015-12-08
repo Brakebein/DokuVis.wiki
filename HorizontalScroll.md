@@ -1,4 +1,3 @@
-#HorizontalScroll
 Einfache Directive, die das Mousescroll-Event umleitet in eine horizontale Scrollbewegung.
 
 ###Aufbau
