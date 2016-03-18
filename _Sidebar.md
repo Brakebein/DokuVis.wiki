@@ -1,5 +1,6 @@
 **Setup**
 * [[XAMPP Setup]]
+* [[AngularJS Style Guide]]
 
 **Directives**
 * [[HorizontalScroll]]
