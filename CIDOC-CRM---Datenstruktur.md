@@ -6,4 +6,4 @@ Für die verschiedenen Domänen wurden folgende Konzepte entwickelt:
 
 ## Dokumente/Quellmaterial
 
-![Datenstruktur für Quellmaterial](https://cacoo.com/diagrams/RvmHKNN0H5LsE07s-DA912.png)
+![Datenstruktur für Quellmaterial](https://dl.dropboxusercontent.com/u/57230651/github_images/DB%20Quellen.png)
