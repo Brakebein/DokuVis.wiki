@@ -7,6 +7,8 @@ Da es sich bei den 3D-Modellen üblicherweise um recht große Dateien handelt, s
 * **post_max_size=2000M** - Maximum size of POST data that PHP will accept (default: 8M)
 * **upload_max_filesize=2000M** - Maximum allowed size for uploaded files (default: 2M)
 
+_In Zukunft soll aber alles über node.js laufen._
+
 -
 
 ###Apache
