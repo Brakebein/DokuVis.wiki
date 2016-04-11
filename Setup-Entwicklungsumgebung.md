@@ -10,7 +10,7 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 * [Ghostscript](##Ghostscript) (zum Aufteilen von Pdf-Dokumenten in einzelne Seiten)
 * [Tesseract](##Tesseract) (Texterkennung)
 * [PDFtk Server](##PDFtk Server) Server (zum Zusammenführen von Pdf-Dokumenten)
-* [Swish-e](#Swish-e) (Indizierung von Texten)
+* [Swish-e](#swish-e) (Indizierung von Texten)
 * [OpenCTM](##OpenCTM) (Kompression von 3D-Daten)
 
 Weitere Instruktionen
