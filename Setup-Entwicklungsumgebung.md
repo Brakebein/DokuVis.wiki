@@ -5,6 +5,7 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 ### Serverseitige Programme
 
 * [XAMPP](#xampp) (Apache-Distribution mit MySQL und PHP
+* [Node.js](#node.js) (serverseitiges JavaScript)
 * [Neo4j](#neo4j) (Graphdatenbank)
 * [ImageMagick](#imagemagick) (Bildbearbeitung über Kommandozeile)
 * [Ghostscript](#ghostscript) (zum Aufteilen von Pdf-Dokumenten in einzelne Seiten)
@@ -12,8 +13,6 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 * [PDFtk Server](#pdftk-server) Server (zum Zusammenführen von Pdf-Dokumenten)
 * [Swish-e](#swish-e) (Indizierung von Texten)
 * [OpenCTM](#openctm) (Kompression von 3D-Daten)
-
-Weitere Instruktionen
 
 ## XAMPP
 Bei mir aktuell installierte PHP Version 5.5.30
@@ -74,6 +73,12 @@ Die Seite sollte dann über `https:\\dokuvis.local` erreichbar sein.
 
 ### MySQL Setup
 _// TODO_
+
+## Node.js
+In Zukunft sollen alle Datenbankabfragen und serverseitigen Prozesse hierüber laufen.
+[Download](https://nodejs.org/en/download/)
+
+Muss im `api`-Ordner (`cd DokuVis\api`) ausgeführt werden: `node server.js`
 
 ## Neo4j
 Aktuelle Version: Neo4j 2.3.3
