@@ -1,5 +1,5 @@
 **Setup**
-* [[XAMPP Setup]]
+* [[Setup Entwicklungsumgebung]]
 * [[AngularJS Style Guide]]
 
 **Directives**
