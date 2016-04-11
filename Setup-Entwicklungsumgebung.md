@@ -4,14 +4,14 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 
 ### Serverseitige Programme
 
-* [XAMPP](##xampp) (Apache-Distribution mit MySQL und PHP
-* [Neo4j](##neo4j) (Graphdatenbank)
-* [ImageMagick](##imagemagick) (Bildbearbeitung über Kommandozeile)
-* [Ghostscript](##ghostscript) (zum Aufteilen von Pdf-Dokumenten in einzelne Seiten)
-* [Tesseract](##tesseract) (Texterkennung)
-* [PDFtk Server](##pdftk-server) Server (zum Zusammenführen von Pdf-Dokumenten)
+* [XAMPP](#xampp) (Apache-Distribution mit MySQL und PHP
+* [Neo4j](#neo4j) (Graphdatenbank)
+* [ImageMagick](#imagemagick) (Bildbearbeitung über Kommandozeile)
+* [Ghostscript](#ghostscript) (zum Aufteilen von Pdf-Dokumenten in einzelne Seiten)
+* [Tesseract](#tesseract) (Texterkennung)
+* [PDFtk Server](#pdftk-server) Server (zum Zusammenführen von Pdf-Dokumenten)
 * [Swish-e](#swish-e) (Indizierung von Texten)
-* [OpenCTM](##openctm) (Kompression von 3D-Daten)
+* [OpenCTM](#openctm) (Kompression von 3D-Daten)
 
 Weitere Instruktionen
 
