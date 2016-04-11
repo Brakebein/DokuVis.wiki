@@ -5,7 +5,7 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 ### Serverseitige Programme
 
 * [XAMPP](#xampp) (Apache-Distribution mit MySQL und PHP
-* [Node.js](#node.js) (serverseitiges JavaScript)
+* [Node.js](#nodejs) (serverseitiges JavaScript)
 * [Neo4j](#neo4j) (Graphdatenbank)
 * [ImageMagick](#imagemagick) (Bildbearbeitung über Kommandozeile)
 * [Ghostscript](#ghostscript) (zum Aufteilen von Pdf-Dokumenten in einzelne Seiten)
