@@ -82,7 +82,9 @@ In Zukunft sollen alle Datenbankabfragen und serverseitigen Prozesse hierüber l
 
 [Download](https://nodejs.org/en/download/)
 
-Muss im `api`-Ordner (`cd DokuVis\api`) ausgeführt werden: `node server.js`
+Folgendes muss im `api`-Ordner (`cd DokuVis\api`) ausgeführt werden:
+* `npm update` um die Abhängigkeiten (node_modules) nachzuinstallieren
+* `node server.js` um die Server-API zu starten
 
 ## Neo4j
 Aktuelle Version: Neo4j 2.3.3
