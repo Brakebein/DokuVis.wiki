@@ -3,7 +3,6 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 ## Zu installierende Tools
 
 ### Serverseitige Programme
-
 * [XAMPP](#xampp) (Apache-Distribution mit MySQL und PHP
 * [Node.js](#nodejs) (serverseitiges JavaScript)
 * [Neo4j](#neo4j) (Graphdatenbank)
@@ -13,6 +12,10 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 * [PDFtk Server](#pdftk-server) Server (zum Zusammenführen von Pdf-Dokumenten)
 * [Swish-e](#swish-e) (Indizierung von Texten)
 * [OpenCTM](#openctm) (Kompression von 3D-Daten)
+
+### Versionskontrolle
+* [Git](#git) (version control system)
+* [TortoiseGit](#tortoisegit) (GUI für Git)
 
 ## XAMPP
 Bei mir aktuell installierte PHP Version 5.5.30
@@ -115,3 +118,11 @@ Wird aktuell verwendet, wird aber offenbar nicht mehr weiterentwickelt. Was hat 
 
 ## OpenCTM
 [Download](http://openctm.sourceforge.net/?page=download)
+
+## Git
+[Download](https://git-scm.com/downloads)
+
+## TortoiseGit
+[Download](https://tortoisegit.org/download/)
+
+TortoiseGit ist nur eins von vielen GUI Clients. Eine Übersicht über weitere gibt es [hier](https://git-scm.com/downloads/guis).
