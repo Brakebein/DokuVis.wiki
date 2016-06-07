@@ -18,6 +18,6 @@ Auflistung der verwendeten Frameworks + Verlinkung zu Homepages/GitHub-Seiten un
 * [angular-gantt](https://github.com/angular-gantt/angular-gantt) - gantt chart
 * [angular-file-upload](https://github.com/nervgh/angular-file-upload) - file uploader with dropdown area
 * [angular-canvas-painter](https://github.com/pwambach/angular-canvas-painter)
-* [angular-minicolors](https://github.com/kaihenzler/angular-minicolors)
+* [angular-minicolors](https://github.com/kaihenzler/angular-minicolors) - wrapper-directive for jQuery MiniColors
 
 _wird noch vervollständigt_
