@@ -109,7 +109,7 @@ In Zukunft sollen alle Datenbankabfragen und serverseitigen Prozesse hierüber l
 
 [Download](https://nodejs.org/en/download/)
 
-Weitere Instruktionen zu Node.js, `npm` und `bower` [hier](##nodebowercomponents)
+Weitere Instruktionen zu Node.js, `npm` und `bower` [hier](##nodebower-components)
 
 ## Neo4j
 Aktuelle Version: Neo4j 2.3.3
