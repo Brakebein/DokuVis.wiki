@@ -21,9 +21,9 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 Nach der Installation von [Node.js](#nodejs) steht auch der Node Package Manager `npm` zur Verfügung. Nun können all die Module und Komponenten nachgeladen werden, die nicht mit im Repository gespeichert werden.
 
 Im Projekt-Root-Ordner folgende Befehle in der Kommandozeile ausführen:
-* `npm install -g bower` - package manager for the web
+* `npm install -g bower` - [package manager for the web](http://bower.io/)
 * `bower install` - installiert alle Bower components, die in `bower.json` als Abhängigkeiten aufgelistet sind
-* `npm install -g grunt-cli` - JavaScript Task Runner
+* `npm install -g grunt-cli` - [JavaScript Task Runner](http://gruntjs.com/)
 * `npm install` - installiert alle node modules, die in `package.json` aufgeführt sind
 
 Um neue bower Komponenten zu installieren:
