@@ -17,6 +17,33 @@ Um die Applikation lokal laufen lassen und weiterentwickeln zu können, werden f
 * [Git](#git) (version control system)
 * [TortoiseGit](#tortoisegit) (GUI für Git)
 
+### Node/Bower components
+Nach der Installation von [Node.js](#nodejs) steht auch der Node Package Manager `npm` zur Verfügung. Nun können all die Module und Komponenten nachgeladen werden, die nicht mit im Repository gespeichert werden.
+
+Im Projekt-Root-Ordner folgende Befehle in der Kommandozeile ausführen:
+* `npm install -g bower` - package manager for the web
+* `bower install` - installiert alle Bower components, die in `bower.json` als Abhängigkeiten aufgelistet sind
+* `npm install -g grunt-cli` - JavaScript Task Runner
+* `npm install` - installiert alle node modules, die in `package.json` aufgeführt sind
+
+Um neue bower Komponenten zu installieren:
+* `bower install <package> --save` - lädt das packege herunter und fügt es als Abhängigkeit in `bower.json` hinzu
+* `grunt wiredep` - injiziert die .js oder .css-Dateien in die `index.html`
+
+Außerdem die Node-Module im `api`-Ordner (`cd api`) nachinstallieren:
+* `npm install` um die Abhängigkeiten (node_modules) nachzuinstallieren
+* `node server.js` um die Server-API zu starten
+
+Damit die Konsole nicht blockiert wird, empfiehlt es sich, einen Process Manager für Node.js zu installieren:
+* `npm install -g pm2` - [process manager for Node.js](http://pm2.keymetrics.io/)
+* `pm2 start server.js` - startet die Server-API
+* `pm2 restart server`
+* `pm2 delete server`
+
+`pm2` ist allerdings eher für den Produktionseinsatz gedacht, weshalb Konsolenausgaben auch nicht in die Konsole geschrieben werden, was bei der Entwicklung hilfreich ist, sondern in Log-Dateien.
+
+---
+
 ## XAMPP
 Bei mir aktuell installierte PHP Version 5.5.30
 
@@ -82,9 +109,7 @@ In Zukunft sollen alle Datenbankabfragen und serverseitigen Prozesse hierüber l
 
 [Download](https://nodejs.org/en/download/)
 
-Folgendes muss im `api`-Ordner (`cd DokuVis\api`) ausgeführt werden:
-* `npm update` um die Abhängigkeiten (node_modules) nachzuinstallieren
-* `node server.js` um die Server-API zu starten
+Weitere Instruktionen zu Node.js, `npm` und `bower` [hier](##nodebowercomponents)
 
 ## Neo4j
 Aktuelle Version: Neo4j 2.3.3
