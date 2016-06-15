@@ -143,6 +143,8 @@ Wird aktuell verwendet, wird aber offenbar nicht mehr weiterentwickelt. Was hat 
 
 [Download](http://swish-e.org/download/index.html)
 
+In der `data/default_swish.config` müssen die Pfade angepasst werden zu den Stopwords etc.
+
 ## OpenCTM
 [Download](http://openctm.sourceforge.net/?page=download)
 
