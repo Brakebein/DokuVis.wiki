@@ -17,6 +17,8 @@ Auflistung der verwendeten Frameworks + Verlinkung zu Homepages/GitHub-Seiten un
 * [angular-strap](https://github.com/mgcrea/angular-strap) - modals, alerts, asides, typeaheads etc.
 * [angular-gantt](https://github.com/angular-gantt/angular-gantt) - gantt chart
 * [angular-file-upload](https://github.com/nervgh/angular-file-upload) - file uploader with dropdown area
+* [angluar-acl](https://github.com/mikemclin/angular-acl) - role-based permissions for AngularJS
+* [angular-translate](https://angular-translate.github.io/) - i18n for Angular apps
 * [angular-canvas-painter](https://github.com/pwambach/angular-canvas-painter)
 * [angular-minicolors](https://github.com/kaihenzler/angular-minicolors) - wrapper-directive for jQuery MiniColors
 
