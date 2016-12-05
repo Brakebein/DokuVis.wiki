@@ -22,4 +22,4 @@ Auflistung der verwendeten Frameworks + Verlinkung zu Homepages/GitHub-Seiten un
 * [angular-canvas-painter](https://github.com/pwambach/angular-canvas-painter)
 * [angular-minicolors](https://github.com/kaihenzler/angular-minicolors) - wrapper-directive for jQuery MiniColors
 
-_wird noch vervollständigt_
+_Liste unvollständig, wird noch vervollständigt._
