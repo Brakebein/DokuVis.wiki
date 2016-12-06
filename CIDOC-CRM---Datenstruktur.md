@@ -17,3 +17,9 @@ Die Metadaten bzgl. der Entstehung werden über *E65 Creation Event* verknüpft,
 Auch eine Quelle, primär Pläne, können durch eine 3D-Ebene repräsentiert werden und so im Raum verortet werden. Diese 3D-Ebene wird durch *E36 Visual Item* und *E73 Information Object* repräsentiert.
 
 Die Referenz zu der eigentlichen Bilddatei wird mit der Klasse *E75 Conceptual Object Appellation* gespeichert.
+
+## Kommentare
+
+_Bild einfügen_
+
+Kommentare sind in erster Linie Texte. Zentraler Element ist dabei ein Knoten der Klasse *E33 Linguistic Object*. Der eigentliche Text wird in einem extra Knoten gespeichert (*E62 String*). Über *E65 Creation Event* wird die Verknüpfung zu Autor und Zeit sichergestellt. Die Beziehung *P129 is about* stellt die Verbindung zu dem Objekt her, worüber der Kommentar handelt. Dieses Schema kann man rekursiv anwenden, so dass man auch ein Kommentar zu einem Kommentar erstellen kann. Die Art des Kommentars wird über *E55 Type* festgesetzt.
