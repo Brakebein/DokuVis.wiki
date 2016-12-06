@@ -27,7 +27,7 @@ Im Projekt-Root-Ordner folgende Befehle in der Kommandozeile ausführen:
 * `npm install` - installiert alle node modules, die in `package.json` aufgeführt sind
 
 Um neue bower Komponenten zu installieren:
-* `bower install <package> --save` - lädt das packege herunter und fügt es als Abhängigkeit in `bower.json` hinzu
+* `bower install <package> --save` - lädt das package herunter und fügt es als Abhängigkeit in `bower.json` hinzu
 * `grunt wiredep` - injiziert die .js oder .css-Dateien in die `index.html`
 
 Außerdem die Node-Module im `api`-Ordner (`cd api`) nachinstallieren:
