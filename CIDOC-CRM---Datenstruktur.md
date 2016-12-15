@@ -4,7 +4,19 @@ Die Daten sind nach dem [CIDOC Conceptual Reference Model](http://www.cidoc-crm.
 
 Für die verschiedenen Domänen wurden folgende Konzepte entwickelt:
 
-_alles work-in-progress_
+_work-in-progress_
+
+## Initiale Knoten
+
+_Bild einfügen_
+
+Jedes Projekt wird unter einer eigenen Domäne (bzw. Label) geführt. Das heißt, die Graphen der einzelnen Objekte liegen unabhängig von einander in der Datenbank vor. Das heißt auch, dass beim Anlegen eines neuen Projektes eine ganze Reihe Knoten angelegt wird, die immer wieder gebraucht werden, primär zur Typisierung, wie z.B. Quell- und Kommentartypen (daher auch fast ausschließlich *E55 Type*). Außerdem wird das Projekt als solches als Knoten angelegt (*E7 Activity*) und der Ersteller/erste Mitarbeiter des Projekts (*E21 Person*).
+
+## Projekte und Unterprojekte
+
+_Bild einfügen_
+
+Projekte werden als eine Aktivität (*E7 Activity*) interpretiert. Ebenso Unterprojekte, die dann Teil des Gesamtprojektes sind (*P9 consists of*). Informationen zum Projekt/Unterprojekt sind zur Zeit als *E62 String* über *P3 has note* verknüpft. Über *P15 was influenced by* wird die Zugehörigkeit einer Quelle (*E31 Document*) zum Unterprojekt abgebildet. Das trifft auch auf die Modellobjekte (*E22 Man-Made Object*) zu. Da wird allerdings noch jeweils ein "root"-Knoten angelegt, der immer jeweils das ganze Modell repräsentiert.
 
 ## Dokumente/Quellmaterial
 
