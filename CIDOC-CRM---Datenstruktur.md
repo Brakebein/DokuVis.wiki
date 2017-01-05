@@ -14,7 +14,7 @@ Jedes Projekt wird unter einer eigenen Domäne (bzw. Label) geführt. Das heißt
 
 ## Projekte und Unterprojekte
 
-![Projekte und Unterprojekte](https://raw.githubusercontent.com/Brakebein/DokuVis/master/docs/wiki/graph_projekte.png)
+![Projekte und Unterprojekte](https://raw.githubusercontent.com/Brakebein/DokuVis/master/docs/wiki/graph_projekt.png)
 
 Projekte werden als eine Aktivität (*E7 Activity*) interpretiert. Ebenso Unterprojekte, die dann Teil des Gesamtprojektes sind (*P9 consists of*). Informationen zum Projekt/Unterprojekt sind zur Zeit als *E62 String* über *P3 has note* verknüpft. Über *P15 was influenced by* wird die Zugehörigkeit einer Quelle (*E31 Document*) zum Unterprojekt abgebildet. Das trifft auch auf die Modellobjekte (*E22 Man-Made Object*) zu. Da wird allerdings noch jeweils ein "root"-Knoten angelegt, der immer jeweils das ganze Modell repräsentiert.
 
